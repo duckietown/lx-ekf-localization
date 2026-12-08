@@ -57,18 +57,18 @@ Update your LX definition and instructions,
 
 - 💻 Update your laptop/desktop: `dts desktop update`
 
-- 🚙 Update your Duckiebot: `dts duckiebot update ROBOTNAME` (where `ROBOTNAME` is the name of your Duckiebot - real or virtual.)
+- 🚙 Update your Duckiebot: `dts duckiebot update ROBOT_NAME` (where `ROBOT_NAME` is the name of your Duckiebot - real or virtual.)
 
 - 🚙 If you use a real Duckiebot, make sure its camera is calibrated (intrinsic and extrinsic calibration): every camera is slightly different and mounted slightly differently, and the AprilTag range and bearing measurements used by the EKF are computed with the intrinsic calibration. Follow the [camera calibration instructions](https://docs.duckietown.com/ente/duckietown-manual/20-operations/04-calibrations/duckiebot-camera-calibration.html).
 
 **Note**: if your virtual robot hangs indefinitely when you try to update it, you can try to restart it with:
 
-    dts duckiebot virtual restart ROBOTNAME
+    dts duckiebot virtual restart ROBOT_NAME
 
 - 🚙 This LX runs on ROS 2. Bring the ROS 2 stack of the robot up (real or virtual; the virtual robot still autoboots the ROS 1 stack, so the ROS 2 stack is started explicitly for now):
 
-    dts stack up -H ROBOTNAME ros2/duckiebot
-    dts stack up -H ROBOTNAME ros2-core/default
+    dts stack up -H ROBOT_NAME ros2/duckiebot
+    dts stack up -H ROBOT_NAME ros2-core/default
 
 
 ## 3. Work on the exercise
