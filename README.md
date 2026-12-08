@@ -68,7 +68,6 @@ Update your LX definition and instructions,
 - 🚙 This LX runs on ROS 2. Bring the ROS 2 stack of the robot up (real or virtual; the virtual robot still autoboots the ROS 1 stack, so the ROS 2 stack is started explicitly for now):
 
     dts stack up -H ROBOT_NAME ros2/duckiebot
-    dts stack up -H ROBOT_NAME ros2-core/default
 
 
 ## 3. Work on the exercise
@@ -133,7 +132,6 @@ Then start the ROS 2 stack on the virtual robot:
 
 ```
 dts stack up -H ROBOT_NAME ros2/duckiebot
-dts stack up -H ROBOT_NAME ros2-core/default
 ```
 
 Now that your virtual robot is ready, you can start the Duckiematrix. From a terminal in this exercise directory that you 
